@@ -12,8 +12,8 @@
 - Real estate agency
 
 ## Guides
-- [Real Estate Agency Troy NY | Colin McDonald](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/real-estate-agency-troy-ny/): Real estate agency Troy NY support for your next move, with direct guidance through each step. Call Colin McDonald to talk through your plans today.
 - [Real Estate Agency Troy | Colin McDonald](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/real-estate-agency-troy/): Real estate agency Troy guidance for buying or selling, with personal help from Colin McDonald. Call McDonald Real Estate Co. to plan your next step.
+- [Real Estate Agency Troy NY | Colin McDonald](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/real-estate-agency-troy-ny/): Real estate agency Troy NY support for your next move, with direct guidance through each step. Call Colin McDonald to talk through your plans today.
 - [Real Estate Agents Troy Homeowners Can Talk With](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/real-estate-agents-troy/): Real estate agents Troy homeowners can consult for personal guidance on a sale or purchase. Talk with Colin McDonald in Troy about your next move today.
 - [Realtor Troy Buyers and Sellers Can Speak With](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/realtor-troy/): A realtor Troy buyers and sellers can speak with directly for personal guidance and practical next steps. Call Colin McDonald in Troy to discuss your plans.
 - [Real Estate Troy Guide for Buyers and Sellers](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/real-estate-troy/): Get clear, personal guidance for real estate in Troy, NY, from early planning to closing. Call Realtor Colin McDonald to discuss your next step today.
@@ -23,6 +23,9 @@
 - [realtor near me Troy for a more personal move](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/realtor-near-me-troy/): Find realtor near me Troy for clear guidance through a home sale or purchase. Get personal support for your Troy plans, call Colin to discuss next steps.
 - [real estate brokers Troy for thoughtful property planning](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/real-estate-brokers-troy/): Compare real estate brokers Troy by how they communicate and guide decisions. Get personal help with your Troy property plans, call Colin to talk today.
 
+## Newsroom
+- [Troy Buyers and Sellers Can Explore McDonald Real Estate Co.'s New Guide](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/news/2026-12-08-troy-buyers-and-sellers-can-explore-mcdonald-real/): McDonald Real Estate Co. has published a Troy real estate guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Real Estate Agency in Troy, New York](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/): Get personal guidance and direct communication for your next move in Troy, New York. Call +1518-505-4977.
 - [About McDonald Real Estate Co.](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/about/): About Realtor Colin McDonald - McDonald Real Estate Co., Troy.
@@ -30,4 +33,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/news/rss.xml)
 - [Main resource site](https://colin-mcdonald-troy.localwebsites.chatgpt.site)
