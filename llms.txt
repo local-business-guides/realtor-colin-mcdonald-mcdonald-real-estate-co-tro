@@ -39,4 +39,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/realtor-colin-mcdonald-mcdonald-real-estate-co-tro/news/rss.xml)
-- [Main resource site](https://colin-mcdonald-troy.localwebsites.chatgpt.site/news/2026-12-18-troy-residents-can-start-their-agent-search-with-a-new/)
+- [Main resource site](https://colin-mcdonald-troy.localwebsites.chatgpt.site/resources/)
